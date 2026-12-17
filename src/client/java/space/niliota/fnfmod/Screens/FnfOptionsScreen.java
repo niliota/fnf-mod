@@ -20,7 +20,7 @@ import java.util.function.DoubleConsumer;
 import java.util.function.DoubleSupplier;
 import java.util.function.Supplier;
 
-// Blocky Friday's options, opened with the "Options" button in the Mic menu. Set once and used for every song,
+// BlockXML's options, opened with the "Options" button in the Mic menu. Set once and used for every song,
 // like Minecraft's own options. Saved to config/fnfmod.json when the screen is closed.
 // Same look as the song browser: categories on the left, the picked category's options on the right
 // (switches and sliders, each with a short line saying what it does).

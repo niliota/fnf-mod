@@ -66,7 +66,7 @@ public class PackSelectScreen extends Screen {
     private boolean showAdvanced = false;
 
     public PackSelectScreen(Component title) {
-        super(Component.literal("Blocky Friday"));
+        super(Component.literal("BlockXML"));
     }
 
     // open with this pack and song picked (the results screen's "Songs")
@@ -367,7 +367,7 @@ public class PackSelectScreen extends Screen {
         super.render(g, mouseX, mouseY, delta);
 
         // title (or the VS rival), left in the top bar
-        String title = ClientVs.inMatch() ? "VS " + ClientVs.rivalName + ": pick a song" : "Blocky Friday";
+        String title = ClientVs.inMatch() ? "VS " + ClientVs.rivalName + ": pick a song" : "BlockXML";
         int titleSpace = this.width - MARGIN * 2 - Math.min(180, this.width / 3) - (ClientSongCatalog.canChoose() ? 180 : 0);
         g.drawString(this.font, Ui.cut(this.font, title, titleSpace), MARGIN, 11, ClientVs.inMatch() ? Ui.CYAN : Ui.TEXT, true);
 

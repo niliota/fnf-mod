@@ -2,7 +2,7 @@
 	"schemaVersion": 1,
 	"id": "fnfmod",
 	"version": "${version}",
-	"name": "Blocky Friday",
+	"name": "BlockXML",
 	"description": "Play Friday Night Funkin' mods inside Minecraft, on your own or against your friends. Funkin' on a Blocky Friday, yeah!",
 	"authors": [
 		"niliota"

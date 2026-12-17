@@ -7,7 +7,7 @@ import net.minecraft.client.gui.components.AbstractButton;
 import net.minecraft.client.gui.narration.NarrationElementOutput;
 import net.minecraft.network.chat.Component;
 
-// The look of Blocky Friday's menus: flat see-through panels, FNF colors, and a flat button to go with them.
+// The look of BlockXML's menus: flat see-through panels, FNF colors, and a flat button to go with them.
 // Everything is drawn with plain rectangles, so it looks the same with any resource pack.
 public class Ui {
     // colors (ARGB)
